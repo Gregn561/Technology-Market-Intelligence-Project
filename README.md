@@ -7,3 +7,15 @@ A customer-facing market intelligence application built for a technology researc
 Problem Statement
 
 Technology research teams spend significant time manually tracking target companies across fragmented financial databases, press releases, and internal reports. This project streamlines that workflow by unifying data ingestion and providing a reliable, source-cited search and Q&A interface.
+
+The application will have five main capabilities:
+1. Company workspace: users configure companies and topics they want
+to monitor.
+2. Data integrations: backend connectors retrieve information from ap-
+proved APIs and permitted public sources.
+3. Research library: normalized records and source documents are stored
+and searchable.
+4. AI research assistant: users ask questions and receive answers grounded
+in retrieved documents, with citations.
+5. Deployment and operations: the application is tested, containerized,
+deployed, monitored, and documented.
