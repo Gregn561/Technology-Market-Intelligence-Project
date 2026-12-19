@@ -23,7 +23,6 @@ deployed, monitored, and documented.
 
 Architecture & Tech Stack
 
-(Update these placeholders with your exact tools)
 • Language & Backend: Python, SQL, FastAPI
 • Database & Storage: PostgreSQL (with pgvector for embeddings)
 • Data Sources & APIs: yfinance
