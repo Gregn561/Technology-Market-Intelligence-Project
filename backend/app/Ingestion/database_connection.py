@@ -29,4 +29,6 @@ def test_connection():
                 """)
             )
             database, user, version = result.fetchone()
+    except:
+        print("placeholder")
             
