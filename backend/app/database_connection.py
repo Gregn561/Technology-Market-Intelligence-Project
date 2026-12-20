@@ -29,6 +29,16 @@ def test_connection():
                 """)
             )
             database, user, version = result.fetchone()
-    except:
-        print("placeholder")
+    
+        print("successfully connected!")
+        print(f"database{database}")
+        print(f"user:{user}")
+        print(f"version:{version}")
+
+    except Exception as error:
+        print(f"database connection failed: {error}")
+        raise
+
+if __name__ == "__main__":
+    test_connection()
             
