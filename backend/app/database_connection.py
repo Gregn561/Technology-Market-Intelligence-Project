@@ -3,9 +3,9 @@ from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
 #load env variables
-load_dotenv(verbose=True,)
+load_dotenv(verbose=True,override=True)
 
-database_url = os.getenv("database_url")
+database_url = os.getenv("database_url","postgresql+psycopg://gregnelson@localhost:5432/market_intelligence")
 
 if not database_url:
     raise RuntimeError("database url is missing from .env")
@@ -31,7 +31,7 @@ def test_connection():
             database, user, version = result.fetchone()
     
         print("successfully connected!")
-        print(f"database{database}")
+        print(f"database:{database}")
         print(f"user:{user}")
         print(f"version:{version}")
 
