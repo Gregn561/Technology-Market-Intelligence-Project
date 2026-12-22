@@ -1,5 +1,7 @@
+#packages: pandas, yfinance
+
 import pandas as pd
-import yfinance as yf
+import yfinance as yf  
 import warnings
 
 tickers = ["AAPL","NVDA","MSFT","AMD"]
@@ -26,7 +28,7 @@ def get_market_data(ticker_list, period="1y", interval="1d"):
         group_by = "ticker",
         auto_adjust = True,
         actions = True,
-        progress = False,
+        progress = True,
         threads = True,
         multi_level_index = True
     )
@@ -75,7 +77,6 @@ def get_market_data(ticker_list, period="1y", interval="1d"):
         warnings.warn(f"no data found for {missing_tickers}")
     
     return market_df
-
 
 if  __name__ == "__main__":
     
